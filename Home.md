@@ -202,7 +202,6 @@
         function mostrarMensagem() {
             const mensagem = document.getElementById('mensagem');
             const botao = document.querySelector('.botao-interativo button');
-            
             if (mensagem.style.display === 'none' || mensagem.style.display === '') {
                 mensagem.style.display = 'block';
                 botao.textContent = 'Ocultar mensagem';
