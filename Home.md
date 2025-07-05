@@ -163,13 +163,11 @@
                 <li>Pescar</li>
             </ul>
         </div>
-        
         <!-- 4. Imagem representando um hobby -->
         <div class="hobby-image">
             <h3>Fotografia - Uma das minhas paixões</h3>
             <img src="https://nxboats.com.br/wp-content/uploads/2024/09/tipos-de-pesca.jpg">
         </div>
-        
         <!-- 5. Tabela com países que gostaria de visitar -->
         <h2>Meus Hobbys Favoritos</h2>
         <table>
@@ -194,7 +192,6 @@
                 </tr>
             </tbody>
         </table>
-        
         <!-- 6. Link para site de interesse -->
         <div class="link-section">
             <h3>Site de Interesse</h3>
