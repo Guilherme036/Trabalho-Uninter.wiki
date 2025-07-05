@@ -198,6 +198,8 @@
             <a href="https://maxroll.gg/lost-ark" target="_blank"> Maxroll - Site de Builds de Jogo</a>
         </div>
     </div>
+
+
 	<script>
         function mostrarMensagem() {
             const mensagem = document.getElementById('mensagem');
