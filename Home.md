@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -143,12 +142,10 @@
     <div class="container">
         <!-- 1. Título principal -->
         <h1>Guilherme Ferreira Antunes</h1>
-        
         <!-- 2. Parágrafo com autobiografia -->
         <div class="biografia">
             <p>Olá! Meu nome é Guilherme Ferreira Antunes, tenho 19 anos e moro em Fazenda Rio Grande, PR. Sou estudante de Engenharia de Software e gosto muito da área de tecnologia. Nas horas vagas, gosto de jogar video games, conversar com meus amigos, assistir filmes e pescar.</p>
         </div>
-
 	<!-- Botão interativo -->
         <div class="botao-interativo">
             <button onclick="mostrarMensagem()">Clique para ver uma mensagem!</button>
@@ -157,7 +154,6 @@
 	mais tranquila!" 
             </div>
         </div>
-        
         <!-- 3. Lista não ordenada com hobbies -->
         <div class="hobbies">
             <h2>Meus Hobbies Favoritos</h2>
@@ -221,6 +217,5 @@
             }
         }
     </script>
-
 </body>
 </html>
